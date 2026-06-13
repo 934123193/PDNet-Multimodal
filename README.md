@@ -1,4 +1,4 @@
-# PDNet-Multimodal
+# MPDNet-Multimodal
 
 This repository is the planned public code repository for the manuscript:
 
